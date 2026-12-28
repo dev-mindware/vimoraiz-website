@@ -44,7 +44,7 @@ export const testimonialsData: TestimonialItem[] = [
   {
     id: "mindware",
     name: "Afonso Vicente",
-    role: "Parceiro Tecnológico",
+    role: "CEO",
     company: "Mindware",
     quote: "A VIMORAIZ distingue-se pelo rigor, pela seriedade e pela confiança que imprime em cada relação profissional. É com elevada satisfação que a Mindware se associa a esta parceria, colocando a tecnologia ao serviço de uma gestão mais organizada, segura e eficiente.",
     avatar: "/images/partners/mindware-avatar.png",
