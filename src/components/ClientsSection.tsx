@@ -10,6 +10,7 @@ import {
   ClientLogoNFF,
   ClientLogoJFX,
 } from "./clients/ClientLogos";
+import { PartnersBlock } from "./PartnersBlock";
 import { SectionSpotlight } from "./ui/SectionSpotlight";
 
 const logoMap: Record<string, React.ReactNode> = {
@@ -137,6 +138,9 @@ export const ClientsSection: React.FC = () => {
             </motion.div>
           ))}
         </div>
+
+        {/* Parceiros da VIMORAIZ */}
+        <PartnersBlock />
       </div>
     </section>
   );
