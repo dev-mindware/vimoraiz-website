@@ -6,7 +6,7 @@ export interface TestimonialItem {
   quote: string;
   avatar: string;
   ringColor: string;
-  stars: number;
+  stars?: number;
 }
 
 export interface WaveSlot {

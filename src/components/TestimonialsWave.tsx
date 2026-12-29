@@ -63,9 +63,9 @@ export const TestimonialsWave: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-slate dark:text-slate-200 tracking-tight mb-3 sm:mb-4"
+            className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-slate dark:text-slate-200 tracking-tight text-balance mb-3 sm:mb-4"
           >
-            O Que Dizem os Nossos Clientes
+            O Que Dizem os Nossos Clientes e Parceiros
           </motion.h2>
 
           <motion.p
@@ -207,11 +207,13 @@ export const TestimonialsWave: React.FC = () => {
                   transition={{ duration: 0.35, ease: "easeInOut" }}
                   className="space-y-2 max-w-2xl"
                 >
-                  <div className="flex items-center justify-center gap-1 mb-1">
-                    {[...Array(currentTestimonial.stars)].map((_, i) => (
-                      <Star key={i} size={15} className="fill-brand-yellow text-brand-yellow" />
-                    ))}
-                  </div>
+                  {currentTestimonial.stars && (
+                    <div className="flex items-center justify-center gap-1 mb-1">
+                      {[...Array(currentTestimonial.stars)].map((_, i) => (
+                        <Star key={i} size={15} className="fill-brand-yellow text-brand-yellow" />
+                      ))}
+                    </div>
+                  )}
 
                   <p className="text-slate-700 dark:text-slate-300 text-base md:text-lg font-medium leading-relaxed">
                     &ldquo;{currentTestimonial.quote}&rdquo;
@@ -321,11 +323,13 @@ export const TestimonialsWave: React.FC = () => {
                 className="text-center"
               >
                 {/* 5 Estrelas */}
-                <div className="flex items-center justify-center gap-1 mb-3">
-                  {[...Array(currentTestimonial.stars)].map((_, i) => (
-                    <Star key={i} size={15} className="fill-brand-yellow text-brand-yellow" />
-                  ))}
-                </div>
+                {currentTestimonial.stars && (
+                  <div className="flex items-center justify-center gap-1 mb-3">
+                    {[...Array(currentTestimonial.stars)].map((_, i) => (
+                      <Star key={i} size={15} className="fill-brand-yellow text-brand-yellow" />
+                    ))}
+                  </div>
+                )}
 
                 {/* Citação */}
                 <p className="text-slate-700 dark:text-slate-300 text-sm font-medium leading-relaxed mb-4">

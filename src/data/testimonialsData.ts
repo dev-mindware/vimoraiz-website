@@ -40,5 +40,14 @@ export const testimonialsData: TestimonialItem[] = [
     avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&h=400&q=80",
     ringColor: "var(--testimonial-crimson)", // Vermelho / Carmim central com anel duplo
     stars: 5
+  },
+  {
+    id: "mindware",
+    name: "Afonso Vicente",
+    role: "CEO",
+    company: "Mindware",
+    quote: "A VIMORAIZ distingue-se pelo rigor, pela seriedade e pela confiança que imprime em cada relação profissional. É com elevada satisfação que a Mindware se associa a esta parceria, colocando a tecnologia ao serviço de uma gestão mais organizada, segura e eficiente.",
+    avatar: "/images/partners/mindware-avatar.png",
+    ringColor: "var(--color-brand-mindware)"
   }
 ];
